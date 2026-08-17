@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home - Personal Website</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#202020;font-family:Arial,Helvetica,sans-serif;color:#222}
+.website{width:95%;max-width:900px;margin:20px auto;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.4)}
+.header{height:175px;background-image:linear-gradient(rgba(20,80,110,.18),rgba(20,80,110,.18)),url("header.jpg");background-size:cover;background-position:center;display:flex;justify-content:center;align-items:center}
+.title{background:rgba(0,91,170,.85);color:#fff;padding:14px 25px;font-size:25px;letter-spacing:1px;border-radius:3px}
+.navigation{height:53px;background:#f2f2f2;display:flex;justify-content:center;align-items:center}
+.navigation a{text-decoration:none;color:#8c2c2c;border:1px solid #bcbcbc;background:#fff;padding:9px 45px;font-size:13px;margin-left:-1px}
+.navigation a:hover{background:#eee}
+.content{display:flex;min-height:375px}
+.sidebar{width:28%;border-right:1px solid #ddd;padding:25px 15px;background:#fafafa}
+.sidebar h3{font-size:16px;font-weight:normal;margin:0 0 14px}
+.sidebar p{font-size:13px;line-height:1.4;margin:0}
+.main{width:72%;padding:25px 18px}
+.main h2{font-size:18px;font-weight:normal;margin:0 0 15px}
+.date{font-size:12px;color:#34566f;margin-bottom:12px}
+.profile-picture{width:105px;height:105px;object-fit:cover;object-position:center;display:block;margin-bottom:14px}
+.description{font-size:12px;line-height:1.4;margin-bottom:12px}
+.divider{border:0;border-top:1px solid #ddd;margin:10px 0 15px}
+.activity-title{font-size:18px;font-weight:normal;margin:0 0 15px}
+.activity-text{font-size:12px;margin-bottom:15px}
+.calculator-button{display:inline-block;background:#258ed5;color:#fff;text-decoration:none;padding:9px 15px;border-radius:4px;font-size:12px}
+.footer{background:#07508a;color:#fff;text-align:center;padding:18px;font-size:12px}
+@media(max-width:600px){
+.website{width:96%;margin:10px auto}.header{height:175px}.title{font-size:20px;padding:12px 18px}
+.navigation a{padding:9px 18px;font-size:11px}.sidebar{padding:25px 12px}
+.main{padding:25px 13px}.sidebar h3{font-size:14px}.sidebar p{font-size:11px}
+}
+</style>
+</head>
+<body>
+<div class="website">
+<header class="header"><div class="title">My Personal Website</div></header>
+
+<nav class="navigation">
+<a href="index.html">HOME</a>
+<a href="profile.html">PROFILE</a>
+<a href="contacts.html">CONTACTS</a>
+</nav>
+
+<div class="content">
+<aside class="sidebar">
+<h3>Menu Content</h3>
+<p>Navigation and updates will go here.</p>
+</aside>
+
+<main class="main">
+<h2>Welcome</h2>
+<div class="date">Current Date: Monday, August 17, 2026</div>
+
+<img src="profile.jpg" alt="Profile Picture" class="profile-picture">
+
+<p class="description">
+Welcome to my personal website! This website is still in the process of design and development.
+</p>
+
+<hr class="divider">
+
+<h2 class="activity-title">Laboratory Activity #4</h2>
+<p class="activity-text">Simple Calculator.</p>
+<a href="calculator.html" class="calculator-button">Open Calculator</a>
+</main>
+</div>
+
+<footer class="footer">© 2026 Airish Joy Calata.</footer>
+</div>
+</body>
+</html>
