@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Simple Calculator</title>
+<style>body{font-family:Arial;background:#202020;margin:0}.calc{max-width:400px;margin:40px auto;background:#fff;padding:25px;border-radius:8px;text-align:center}input{width:90%;padding:10px;margin:7px}button{padding:10px 18px;background:#258ed5;color:white;border:0;border-radius:4px}#result{font-size:20px;margin:18px}a{display:block;margin-top:15px;color:#07508a}</style>
+</head><body><div class="calc"><h2>Simple Calculator</h2>
+<input type="number" id="a" placeholder="First number"><input type="number" id="b" placeholder="Second number">
+<button onclick="calculate()">Add</button><div id="result">Result: </div><a href="index.html">Back to Home</a></div>
+<script>function calculate(){let a=Number(document.getElementById('a').value),b=Number(document.getElementById('b').value);document.getElementById('result').textContent='Result: '+(a+b)}</script>
+</body></html>
